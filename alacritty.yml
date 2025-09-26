@@ -1,0 +1,8 @@
+font:
+  # The normal (roman) font.
+  # normal:
+  #   family: monospace
+  #   style: Regular
+
+  # Point size of the font
+  size: 9 # <--- Change this value (e.g., 10.0)
